@@ -1,0 +1,14 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #000;
+  color: #fff;
+}
+
+select option {
+  color: #000;
+  background: #fff;
+}
+
+
+* { box-sizing: border-box;}
